@@ -1,0 +1,4 @@
+INFO:root:Функция fuzz.ratio выполнена за 3.569999898900278e-05
+INFO:root:Функция Levenshtein.ratio выполнена за 9.700001101009548e-06
+INFO:root:Функция Levenshtein.distance выполнена за 1.8900000213761814e-05
+INFO:root:Функция Levenshtein(наш) выполнена за 5.670000064128544e-05
